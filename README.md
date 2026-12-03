@@ -1,7 +1,9 @@
-# Hi, I’m Kevin Wang 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-notebook-dark.png">
+  <img alt="Hi, I’m Kevin Wang. Computer Engineering at the University of Minnesota Twin Cities." src="assets/engineering-notebook-light.png" width="1500" height="306">
+</picture>
 
-**Computer Engineering · University of Minnesota Twin Cities**  
-`@wangyaejun` · [LinkedIn](https://www.linkedin.com/in/kevin-yaejun-wang/) · [Email](mailto:wan01699@umn.edu) · [Portfolio](https://wangyaejun.com/)
+[LinkedIn](https://www.linkedin.com/in/kevin-yaejun-wang/) · [Email](mailto:wan01699@umn.edu) · [Portfolio](https://wangyaejun.com/)
 
 ### About Me
 
@@ -9,7 +11,9 @@ I enjoy building useful and practical applications that solve real-world problem
 
 ### Experience
 
-I have hands-on experience in software, hardware, embedded systems, and robotics. I enjoy working across the hardware and software boundary and exploring how different technologies work together.
+- Computer Lab Assistant
+- Robotics Systems Assistant Intern
+- Drill Instructor · Sergeant (ROKA)
 
 ### Current Focus
 
