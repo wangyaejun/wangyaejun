@@ -19,7 +19,7 @@ Republic of Korea Army · 32nd Infantry Division
 
 ## Current Focus
 
-I’m exploring how AI can help me design and test software, and how to automate routine work. On the hardware side, I’m interested in embedded systems and robotics.
+My current focus is **AI, hardware design, and automation**. I’m exploring how to use AI in engineering workflows, build embedded hardware, and automate repetitive tasks.
 
 ## Let's Connect
 
