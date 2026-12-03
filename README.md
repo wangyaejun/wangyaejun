@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-notebook-dark.png">
-  <img alt="Hi, I’m Kevin Wang. Computer Engineering at the University of Minnesota Twin Cities." src="assets/engineering-notebook-light.png" width="1500" height="306">
-</picture>
+<p align="center">
+  <img src="assets/typing-intro.svg" alt="Hi, I’m Kevin Wang" width="460">
+</p>
+
+<p align="center"><strong>Computer Engineering · University of Minnesota Twin Cities</strong></p>
 
 [LinkedIn](https://www.linkedin.com/in/kevin-yaejun-wang/) · [Email](mailto:wan01699@umn.edu) · [Portfolio](https://wangyaejun.com/)
 

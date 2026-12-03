@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 54" width="460" height="54" role="img" aria-labelledby="intro-title">
+  <title id="intro-title">Hi, I’m Kevin Wang</title>
+  <style>
+    .greeting { fill: #2257ad; }
+    @media (prefers-color-scheme: dark) {
+      .greeting { fill: #80b2ff; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        transform-origin: 83px 0;
+        animation: type 1.65s steps(18, end) 120ms both;
+      }
+      @keyframes type {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="typing-mask">
+      <rect class="reveal" x="83" y="0" width="294" height="54"/>
+    </clipPath>
+  </defs>
+  <text class="greeting" x="83" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" textLength="294" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing-mask)">Hi, I’m Kevin Wang</text>
+</svg>
