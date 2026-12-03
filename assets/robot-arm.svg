@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>Industrial robot arm</title>
+  <g stroke="#387bca" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m7 17 5-7-5-5 4-2 7 6 2 1" fill="none" stroke-width="3"/>
+    <path d="m20 9 2 2-1 2m-2-3-1 3 2 1" fill="none" stroke-width="1.6"/>
+    <g fill="#d5eaff" stroke-width="1.6">
+      <circle cx="7.5" cy="5" r="2.5"/>
+      <circle cx="12" cy="10" r="2"/>
+      <circle cx="7" cy="17" r="2.8"/>
+    </g>
+    <path d="M3 19.5h8l1.5 2H1.5z" fill="#387bca"/>
+  </g>
+</svg>
