@@ -1,21 +1,20 @@
 <p align="center">
-  <img src="assets/typing-intro.svg" alt="Hi, I’m Kevin Wang" width="460">
+  <img src="assets/typing-intro.svg" alt="Hi, I’m Kevin Wang" width="460"><br>
+  <a href="https://wangyaejun.com/"><img src="assets/portfolio.svg" alt="Portfolio" height="34"></a>
+  <a href="https://www.linkedin.com/in/kevin-yaejun-wang/"><img src="assets/linkedin.svg" alt="LinkedIn" height="34"></a>
+  <a href="mailto:wan01699@umn.edu"><img src="assets/email.svg" alt="Email" height="34"></a>
 </p>
 
-<p align="center"><strong>Computer Engineering · University of Minnesota Twin Cities</strong></p>
+## About Me
 
-[LinkedIn](https://www.linkedin.com/in/kevin-yaejun-wang/) · [Email](mailto:wan01699@umn.edu) · [Portfolio](https://wangyaejun.com/)
+I study computer engineering at the University of Minnesota Twin Cities. I like building apps for tasks I find myself repeating, from filling out timesheets to entering the same details on job applications.
 
-### About Me
-
-I enjoy building useful and practical applications that solve real-world problems, simplify everyday tasks, and improve productivity. I'm passionate about turning ideas into tools that make a meaningful difference.
-
-### Experience
+## Experience
 
 - Computer Lab Assistant
 - Robotics Systems Assistant Intern
 - Drill Instructor · Sergeant (ROKA)
 
-### Current Focus
+## Current Focus
 
-I’m currently exploring **software development, artificial intelligence, hardware design, and automation**. I’m particularly interested in using AI in engineering workflows and building intelligent, efficient systems.
+I’m exploring how AI can help me design and test software, and how to automate routine work. On the hardware side, I’m interested in embedded systems and robotics.
