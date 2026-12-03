@@ -1,8 +1,5 @@
 <p align="center">
-  <img src="assets/typing-intro.svg" alt="Hi, I’m Kevin Wang" width="460"><br>
-  <a href="https://wangyaejun.com/"><img src="assets/portfolio.svg" alt="Portfolio" height="34"></a>
-  <a href="https://www.linkedin.com/in/kevin-yaejun-wang/"><img src="assets/linkedin.svg" alt="LinkedIn" height="34"></a>
-  <a href="mailto:wan01699@umn.edu"><img src="assets/email.svg" alt="Email" height="34"></a>
+  <img src="assets/typing-intro.svg" alt="Hi, I’m Kevin Wang" width="460">
 </p>
 
 ## About Me
@@ -23,3 +20,11 @@ Republic of Korea Army · 32nd Infantry Division
 ## Current Focus
 
 I’m exploring how AI can help me design and test software, and how to automate routine work. On the hardware side, I’m interested in embedded systems and robotics.
+
+## Let's Connect
+
+<p>
+  <a href="https://wangyaejun.com/"><img src="assets/portfolio.svg" alt="Portfolio" height="34"></a>
+  <a href="https://www.linkedin.com/in/kevin-yaejun-wang/"><img src="assets/linkedin.svg" alt="LinkedIn" height="34"></a>
+  <a href="mailto:wan01699@umn.edu"><img src="assets/email.svg" alt="Email" height="34"></a>
+</p>
