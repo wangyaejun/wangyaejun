@@ -11,7 +11,7 @@ I study computer engineering at the University of Minnesota Twin Cities. I like 
 **Computer Lab Assistant** 🖥️<br>
 University of Minnesota Twin Cities · Department of Chemistry
 
-**Robotics Systems Assistant Intern** <img src="assets/robot-arm.svg" alt="Robot arm" width="19" height="19"><br>
+**Robotics Systems Assistant Intern** <img src="assets/robot-arm.svg" alt="Robot arm" width="19" height="19" align="absmiddle"><br>
 Minnesota Robotics Institute · University of Minnesota Twin Cities
 
 **Drill Instructor · Sergeant** 🪖<br>
@@ -24,9 +24,9 @@ My current focus is **AI, hardware design, and automation**. I’m exploring how
 ## Let's Connect
 
 <p>
-  <a href="https://wangyaejun.com/"><img src="assets/contact-globe.svg" alt="" width="16" height="16" align="middle">&nbsp;wangyaejun.com</a>
+  <a href="https://wangyaejun.com/"><img src="assets/contact-globe.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;wangyaejun.com</a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/kevin-yaejun-wang/"><img src="assets/contact-linkedin.svg" alt="" width="16" height="16" align="middle">&nbsp;LinkedIn</a>
+  <a href="https://www.linkedin.com/in/kevin-yaejun-wang/"><img src="assets/contact-linkedin.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;LinkedIn</a>
   &nbsp;&nbsp;
-  <a href="mailto:wan01699@umn.edu"><img src="assets/contact-email.svg" alt="" width="16" height="16" align="middle">&nbsp;Email</a>
+  <a href="mailto:wan01699@umn.edu"><img src="assets/contact-email.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Email</a>
 </p>
