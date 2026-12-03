@@ -14,7 +14,7 @@ I study computer engineering at the University of Minnesota Twin Cities. I like 
 **Computer Lab Assistant** 🖥️<br>
 University of Minnesota Twin Cities · Department of Chemistry
 
-**Robotics Systems Assistant Intern** 🤖<br>
+**Robotics Systems Assistant Intern** <img src="assets/robot-arm.svg" alt="Robot arm" width="19" height="19"><br>
 Minnesota Robotics Institute · University of Minnesota Twin Cities
 
 **Drill Instructor · Sergeant** 🪖<br>
