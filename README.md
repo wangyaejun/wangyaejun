@@ -23,8 +23,4 @@ I’m exploring how AI can help me design and test software, and how to automate
 
 ## Let's Connect
 
-<p>
-  <a href="https://wangyaejun.com/"><img src="assets/portfolio.svg" alt="Portfolio" height="34"></a>
-  <a href="https://www.linkedin.com/in/kevin-yaejun-wang/"><img src="assets/linkedin.svg" alt="LinkedIn" height="34"></a>
-  <a href="mailto:wan01699@umn.edu"><img src="assets/email.svg" alt="Email" height="34"></a>
-</p>
+[◎ wangyaejun.com](https://wangyaejun.com/) · [▣ LinkedIn](https://www.linkedin.com/in/kevin-yaejun-wang/) · [✉ Email](mailto:wan01699@umn.edu)
