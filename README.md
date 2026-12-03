@@ -11,9 +11,14 @@ I study computer engineering at the University of Minnesota Twin Cities. I like 
 
 ## Experience
 
-- Computer Lab Assistant
-- Robotics Systems Assistant Intern
-- Drill Instructor · Sergeant (ROKA)
+**Computer Lab Assistant**<br>
+University of Minnesota Twin Cities · Department of Chemistry
+
+**Robotics Systems Assistant Intern**<br>
+Minnesota Robotics Institute · University of Minnesota Twin Cities
+
+**Drill Instructor · Sergeant**<br>
+Republic of Korea Army · 32nd Infantry Division
 
 ## Current Focus
 
