@@ -8,6 +8,9 @@ I enjoy building useful and practical applications that solve real-world problem
 
 ## Experience
 
+**Undergraduate Research Assistant (AI & Electronic Design Automation)** 🔬<br>
+University of Minnesota · Department of Electrical & Computer Engineering
+
 **Computer Lab Assistant** 🖥️<br>
 University of Minnesota Twin Cities · Department of Chemistry
 
@@ -19,7 +22,7 @@ Republic of Korea Army · 32nd Infantry Division
 
 ## Current Focus
 
-My current focus is **AI, hardware design, and automation**. I’m exploring how to use AI in engineering workflows, build embedded hardware, and automate repetitive tasks.
+My current focus is **AI, hardware design, and automation**. I’m exploring how to use AI in engineering workflows. I’m open to internships and collaborations where I can work on hands-on engineering projects.
 
 ## Let's Connect
 
