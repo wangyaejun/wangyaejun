@@ -22,7 +22,9 @@ Republic of Korea Army · 32nd Infantry Division
 
 ## Current Focus
 
-My current focus is **AI, hardware design, and automation**. I’m exploring how to use AI in engineering workflows. I’m open to internships and collaborations where I can work on hands-on engineering projects.
+My current focus is on **AI, hardware design, and automation**, particularly applying AI to engineering workflows and developing tools that improve productivity.
+
+I’m open to internships and collaborations where I can work on hands-on engineering projects.
 
 ## Let's Connect
 
