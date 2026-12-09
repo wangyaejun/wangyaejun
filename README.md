@@ -4,7 +4,7 @@
 
 ## About Me
 
-I study computer engineering at the University of Minnesota Twin Cities. I like building apps for tasks I find myself repeating, from filling out timesheets to entering the same details on job applications.
+I enjoy building useful and practical applications that solve real-world problems, simplify everyday tasks, and improve productivity. I'm passionate about turning ideas into tools that make a meaningful difference.
 
 ## Experience
 
